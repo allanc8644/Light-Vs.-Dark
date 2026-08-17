@@ -2,10 +2,10 @@
 #This was really fun to make
 
 #To Do:
-#
-#Move between rooms
-#Destroying items and adding to the list
-#Dark King win or lose function and flavor text
+#Possibly random encounters
+#more levels
+#HP system
+#battle system
 #error handling
 
 def show_instructions():
